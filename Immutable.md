@@ -1,0 +1,1 @@
+    Is an object whose state cannot be modified after it is created.
