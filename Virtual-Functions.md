@@ -1,0 +1,1 @@
+A virtual method is one that the Abstract Base Class (ABC) says must exist in child classes, but doesn't necessarily actually implement.
