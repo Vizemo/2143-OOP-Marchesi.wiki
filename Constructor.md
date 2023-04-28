@@ -1,0 +1,1 @@
+    It is a special type of subroutine called to create an [object](https://github.com/rugbyprof/2143-Object-Oriented-Programming/wiki/object). It prepares the new object for use, often accepting arguments that the constructor uses to set required member variables.
