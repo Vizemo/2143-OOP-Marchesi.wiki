@@ -1,0 +1,1 @@
+A special kind of function that is defined in a class definition.
