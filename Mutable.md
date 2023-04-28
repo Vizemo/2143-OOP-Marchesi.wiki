@@ -1,0 +1,1 @@
+An object which can be modified after it is created.
