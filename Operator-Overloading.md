@@ -1,0 +1,1 @@
+The assignment of more than one function to a particular operator.
