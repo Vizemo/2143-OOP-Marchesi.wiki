@@ -1,0 +1,1 @@
+A method which is automatically invoked when the object is destroyed.
