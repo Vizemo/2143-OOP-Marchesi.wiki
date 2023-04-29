@@ -1,10 +1,8 @@
-
-***
 Welcome to the 2143-OOP-Marchesi wiki!
 
 [Class](https://github.com/Vizemo/2143-OOP-Marchesi/wiki/Class):
 
-    > A user-defined prototype for an object that defines a set of attributes that characterize any object of the class. The attributes are data members (class variables and instance variables) and methods, accessed via dot notation.
+> Data abstraction is one of the most essential and important features of object-oriented programming in C++. Abstraction means displaying only essential information and hiding the details. Data abstraction refers to providing only essential information about the data to the outside world, hiding the background details or implementation.
 
 [Class Variable](https://github.com/Vizemo/2143-OOP-Marchesi/wiki/Class-Variable):
 
@@ -29,12 +27,12 @@ Welcome to the 2143-OOP-Marchesi wiki!
     A language mechanism for restricting access to some of the object's components.
     A language construct that facilitates the bundling of data with the methods (or other functions) operating on that data.
 
-[Friend Classes and Functions](https://github.com/Vizemo/2143-OOP-Marchesi/wiki/Home/_edit)
+[Friend Classes and Functions](https://github.com/Vizemo/2143-OOP-Marchesi/wiki/Home/_edit):
 [Function Overloading](https://github.com/rugbyprof/2143-Object-Oriented-Programming/wiki/Function-Overloading):
 
     The assignment of more than one behavior to a particular function. The operation performed varies by the types of objects or arguments involved.
 
-[Immutable](https://github.com/Vizemo/2143-OOP-Marchesi/wiki/Immutable)
+[Immutable](https://github.com/Vizemo/2143-OOP-Marchesi/wiki/Immutable):
 
     Is an object whose state cannot be modified after it is created.
 
@@ -78,8 +76,8 @@ Welcome to the 2143-OOP-Marchesi wiki!
 
     The assignment of more than one function to a particular operator.
 
-[Runtime Polymorphism](https://github.com/Vizemo/2143-OOP-Marchesi/wiki/Runtime-Polymorphism)
-[Static Keyword](https://github.com/Vizemo/2143-OOP-Marchesi/wiki/Static-Keyword)
+[Runtime Polymorphism](https://github.com/Vizemo/2143-OOP-Marchesi/wiki/Runtime-Polymorphism):
+[Static Keyword](https://github.com/Vizemo/2143-OOP-Marchesi/wiki/Static-Keyword):
 [Virtual Functions](https://github.com/Vizemo/2143-OOP-Marchesi/wiki/Virtual-Functions):
 
     A virtual method is one that the Abstract Base Class (ABC) says must exist in child classes, but doesn't necessarily actually implement.
