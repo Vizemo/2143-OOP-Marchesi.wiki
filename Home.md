@@ -2,7 +2,7 @@ Welcome to the 2143-OOP-Marchesi wiki!
 
 [Class](https://github.com/Vizemo/2143-OOP-Marchesi/wiki/Class):
 
-    A user-defined prototype for an object that defines a set of attributes that characterize any object of the class. The attributes are data members (class variables and instance variables) and methods, accessed via dot notation.
+    > A user-defined prototype for an object that defines a set of attributes that characterize any object of the class. The attributes are data members (class variables and instance variables) and methods, accessed via dot notation.
 
 [Class Variable](https://github.com/Vizemo/2143-OOP-Marchesi/wiki/Class-Variable):
 
