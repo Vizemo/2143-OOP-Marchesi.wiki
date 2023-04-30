@@ -29,3 +29,9 @@ class C: public A,public B<br>
 * C's constructor called
 
 The destructors are called in reverse order of constructors.
+
+## The diamond problem
+The diamond problem occurs when two superclasses of a class have a common base class. For example, in the following diagram, the TA class gets two copies of all attributes of Person class, this causes ambiguities. 
+
+![image](https://user-images.githubusercontent.com/91359207/235334123-79099ebd-f11d-493f-bd4f-f2fd873b08e9.png)
+
