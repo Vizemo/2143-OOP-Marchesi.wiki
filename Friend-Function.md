@@ -17,6 +17,5 @@ Syntax:
 > friend return_type function_name (arguments);    // for a global function
 
 > friend return_type class_name::function_name (arguments);    // for a member function of another class
-
-<br><br>
+<br>
 ![Screenshot 2023-04-29 215725](https://user-images.githubusercontent.com/91359207/235333349-cf5164f1-736b-41c8-aca0-5195e46b13c1.png)
