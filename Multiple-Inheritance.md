@@ -8,18 +8,18 @@ Eg:
 
 ## Syntax:
 
-class A
-{ 
-... .. ... 
-};
-class B
-{
-... .. ...
-};
-class C: public A,public B
-{
-... ... ...
-};
+class A<br>
+{ <br>
+... .. ... <br>
+};<br>
+class B<br>
+{<br>
+... .. ...<br>
+};<br>
+class C: public A,public B<br>
+{<br>
+... ... ...<br>
+};<br>
 
 ![image](https://user-images.githubusercontent.com/91359207/235334060-baa7ab74-e62b-4f88-8e73-12032c05fbf0.png)
 
