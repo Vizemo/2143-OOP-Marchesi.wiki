@@ -1,16 +1,21 @@
 ### Sources
 <br>1. https://www.geeksforgeeks.org/abstraction-in-cpp/
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
+<br>2. https://www.techtarget.com/whatis/definition/attribute
+<br>3. https://www.geeksforgeeks.org/object-oriented-programming-in-cpp/#
+<br>4. https://www.tutorialspoint.com/What-are-class-variables-instance-variables-and-local-variables-in-Java
+<br>5. https://stackify.com/oop-concepts-composition/
+<br>6. https://www.geeksforgeeks.org/constructors-c/
+<br>7. https://www.geeksforgeeks.org/destructors-c/
+<br>8. https://www.geeksforgeeks.org/encapsulation-in-cpp/
+<br>9. https://www.geeksforgeeks.org/friend-class-function-cpp/
+<br>10. https://www.geeksforgeeks.org/inheritance-in-c/
+<br>11. https://www.tutorialspoint.com/What-are-class-variables-instance-variables-and-local-variables-in-Java
+<br>12. https://dev.to/jps27cse/method-and-attribute-in-oop-3kl
+<br>13. https://www.geeksforgeeks.org/multiple-inheritance-in-c/
+<br>14. https://docs.oracle.com/javase/tutorial/java/concepts/object.html
+<br>15. https://www.geeksforgeeks.org/function-overloading-c/
+<br>16. https://www.geeksforgeeks.org/operator-overloading-cpp/
+<br>17. https://www.geeksforgeeks.org/cpp-polymorphism/
+<br>18. https://stackoverflow.com/questions/1020749/what-are-public-private-and-protected-in-object-oriented-programming
+<br>19. https://stackoverflow.com/questions/35089576/static-methods-in-oop
+<br>20. https://www.geeksforgeeks.org/virtual-function-cpp/
