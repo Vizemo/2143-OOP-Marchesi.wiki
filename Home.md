@@ -12,7 +12,7 @@ Welcome to the 2143-OOP-Marchesi wiki!
 > The building block of C++ that leads to Object-Oriented programming is a Class. It is a user-defined data type, which holds its own data members and member functions, which can be accessed and used by creating an instance of that class. A class is like a blueprint for an object. For Example: Consider the Class of Cars. There may be many cars with different names and brands but all of them will share some common properties like all of them will have 4 wheels, Speed Limit, Mileage range, etc. So here, the Car is the class, and wheels, speed limits, and mileage are their properties.
 
 
-[Composition]():
+[Composition](https://github.com/Vizemo/2143-OOP-Marchesi/wiki/Composition):
 > Composition is one of the fundamental concepts in object-oriented programming. It describes a class that references one or more objects of other classes in instance variables. This allows you to model a has-a association between objects.
 
 
