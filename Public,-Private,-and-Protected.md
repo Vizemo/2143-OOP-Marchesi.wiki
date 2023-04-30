@@ -5,3 +5,5 @@ They are access modifiers and help us implement [Encapsulation](http://en.wikipe
 * public - Any class can refer to the field or call the method.
 
 This assumes these keywords are used as part of a field or method declaration within a class definition.
+
+![image](https://user-images.githubusercontent.com/91359207/235334694-28a9fce6-a687-47c5-ad82-9fc5a9600070.png)
