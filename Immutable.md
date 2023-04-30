@@ -14,3 +14,5 @@ Since String is immutable, once created, a String object always has the same val
 Mutable types seem much more powerful than immutable types. If you were shopping in the Datatype Supermarket, and you had to choose between a boring immutable String and a super-powerful-do-anything mutable StringBuilder, why on earth would you choose the immutable one? StringBuilder should be able to do everything that String can do, plus set() and append() and everything else.
 
 The answer is that immutable types are safer from bugs, easier to understand, and more ready for change. Mutability makes it harder to understand what your program is doing, and much harder to enforce contracts. Here are two examples that illustrate why.
+<br>
+![Screenshot 2023-04-29 220610](https://user-images.githubusercontent.com/91359207/235333556-10b76737-691d-47b6-adeb-1bed736bbfad.png)
