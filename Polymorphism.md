@@ -18,3 +18,5 @@ This type of polymorphism is achieved by Function Overriding. Late binding and d
 ## A. Function Overriding
 
 [Function Overriding](https://www.geeksforgeeks.org/function-overriding-in-cpp/) occurs when a derived class has a definition for one of the member functions of the base class. That base function is said to be overridden.
+
+![image](https://user-images.githubusercontent.com/91359207/235334459-5f4e71a1-4392-4f8c-847f-2fde340c2518.png)
