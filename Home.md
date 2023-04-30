@@ -74,7 +74,7 @@ A class can be derived from more than one base class.
 
 
 [Mutable](https://github.com/Vizemo/2143-OOP-Marchesi/wiki/Mutable):
-An object which can be modified after it is created.
+> An object which can be modified after it is created.
 
 
 [Object](https://github.com/Vizemo/2143-OOP-Marchesi/wiki/Object):
