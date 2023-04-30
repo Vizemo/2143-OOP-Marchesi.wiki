@@ -3,7 +3,7 @@ Data abstraction is one of the most essential and important features of object-o
 Consider a real-life example of a man driving a car. The man only knows that pressing the accelerator will increase the speed of the car or applying brakes will stop the car but he does not know how on pressing the accelerator the speed is actually increasing, he does not know about the inner mechanism of the car or the implementation of the accelerator, brakes, etc in the car. This is what abstraction is.
 ##Types of Abstraction:
 
-1. Data abstraction – This type only shows the required information about the data and hides the unnecessary data.
+1. Data abstraction – This type only shows the required information about the data and hides the unnecessary data.<br>
 2.Control Abstraction – This type only shows the required information about the implementation and hides unnecessary information.
 
 
