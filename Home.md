@@ -44,10 +44,6 @@ Welcome to the 2143-OOP-Marchesi wiki!
 > Is an object whose state cannot be modified after it is created.
 
 
-[Information Hiding](https://github.com/Vizemo/2143-OOP-Marchesi/wiki/Information-Hiding):
-> This is a type of encapsulation can be used to hide data members and members function... Under this definition, encapsulation means that the internal representation of an object is generally hidden from view outside of the object's definition. Typically, only the object's own methods can directly inspect or manipulate its fields.
-
-
 [Inheritance](https://github.com/Vizemo/2143-OOP-Marchesi/wiki/Inheritance):
 > The capability of a class to derive properties and characteristics from another class is called Inheritance. Inheritance is one of the most important features of Object-Oriented Programming. Inheritance is a feature or a process in which, new classes are created from the existing classes. The new class created is called “derived class” or “child class” and the existing class is known as the “base class” or “parent class”. The derived class now is said to be inherited from the base class.
 
