@@ -73,6 +73,10 @@ Welcome to the 2143-OOP-Marchesi wiki!
 A class can be derived from more than one base class.
 
 
+[Mutable](https://github.com/Vizemo/2143-OOP-Marchesi/wiki/Mutable):
+An object which can be modified after it is created.
+
+
 [Object](https://github.com/Vizemo/2143-OOP-Marchesi/wiki/Object):
 > Objects are key to understanding object-oriented technology. Look around right now and you'll find many examples of real-world objects: your dog, your desk, your television set, your bicycle.
 
@@ -85,7 +89,7 @@ A class can be derived from more than one base class.
 > The word “polymorphism” means having many forms. In simple words, we can define polymorphism as the ability of a message to be displayed in more than one form. A real-life example of polymorphism is a person who at the same time can have different characteristics. A man at the same time is a father, a husband, and an employee. So the same person exhibits different behavior in different situations. This is called polymorphism. Polymorphism is considered one of the important features of Object-Oriented Programming.
 
 
-[Public / Private / Protected]():
+[Public / Private / Protected](https://github.com/Vizemo/2143-OOP-Marchesi/wiki/Public,-Private,-and-Protected):
 > They are access modifiers and help us implement Encapsulation (or information hiding). They tell the compiler which other classes should have access to the field or method being defined.
 <br> private - Only the current class will have access to the field or method.
 <br> protected - Only the current class and subclasses (and sometimes also same-package classes) of this class will have access to the field or method.
