@@ -1,1 +1,0 @@
-    A class variable or instance variable that holds data associated with a class and its objects.
