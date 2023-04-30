@@ -5,8 +5,7 @@ Constructor in C++ is a special method that is invoked automatically at the time
 * Constructor is invoked at the time of object creation. It constructs the values i.e. provides data for the object that is why it is known as constructor.
 * Constructor do not return value, hence they do not have a return type.
 
-Characteristics of constructor
-
+## Characteristics of constructor
 The name of the constructor is same as its class name.
 Constructors are mostly declared in the public section of the class though it can be declared in the private section of the class.
 Constructors do not return values; hence they do not have a return type.
@@ -14,8 +13,7 @@ A constructor gets called automatically when we create the object of the class.
 Constructors can be overloaded.
 Constructor can not be declared virtual.
 
-Types of constructor
-
+## Types of constructor
 * Default constructor
 * Parameterized constructor
 * Overloaded constructor
