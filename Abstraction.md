@@ -1,16 +1,16 @@
 Data abstraction is one of the most essential and important features of object-oriented programming in C++. Abstraction means displaying only essential information and hiding the details. Data abstraction refers to providing only essential information about the data to the outside world, hiding the background details or implementation. 
 
 Consider a real-life example of a man driving a car. The man only knows that pressing the accelerator will increase the speed of the car or applying brakes will stop the car but he does not know how on pressing the accelerator the speed is actually increasing, he does not know about the inner mechanism of the car or the implementation of the accelerator, brakes, etc in the car. This is what abstraction is.
-Types of Abstraction:
+##Types of Abstraction:
 
-    Data abstraction – This type only shows the required information about the data and hides the unnecessary data.
-    Control Abstraction – This type only shows the required information about the implementation and hides unnecessary information.
+1. Data abstraction – This type only shows the required information about the data and hides the unnecessary data.
+2.Control Abstraction – This type only shows the required information about the implementation and hides unnecessary information.
 
-Abstraction in C++
+
 ![AbstractioninC-282x300](https://user-images.githubusercontent.com/91359207/235330067-914f124c-bc52-4ad3-bfe3-2c5abbe56b62.png)
-
+Abstraction in C++
  
-Abstraction using Classes
+##Abstraction using Classes
 
 We can implement Abstraction in C++ using classes. The class helps us to group data members and member functions using available access specifiers. A Class can decide which data member will be visible to the outside world and which is not. 
 Abstraction in Header files
