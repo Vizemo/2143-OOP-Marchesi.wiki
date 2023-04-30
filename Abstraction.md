@@ -7,6 +7,7 @@ Types of Abstraction:
     Control Abstraction – This type only shows the required information about the implementation and hides unnecessary information.
 
 Abstraction in C++
+![AbstractioninC-282x300](https://user-images.githubusercontent.com/91359207/235330067-914f124c-bc52-4ad3-bfe3-2c5abbe56b62.png)
 
  
 Abstraction using Classes
