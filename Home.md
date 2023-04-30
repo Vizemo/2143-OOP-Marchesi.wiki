@@ -1,5 +1,7 @@
 Welcome to the 2143-OOP-Marchesi wiki!
 
+You can scroll down and click the hyper links to be taken to a better description of the OOP topics or use the sidebar. Sources are below of each page.
+
 [Abstraction](https://github.com/Vizemo/2143-OOP-Marchesi/wiki/Abstraction):
 > Data abstraction is one of the most essential and important features of object-oriented programming in C++. Abstraction means displaying only essential information and hiding the details. Data abstraction refers to providing only essential information about the data to the outside world, hiding the background details or implementation.
 
