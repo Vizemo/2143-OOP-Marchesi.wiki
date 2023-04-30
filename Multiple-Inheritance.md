@@ -9,3 +9,6 @@ Eg:
 ## Syntax:
 
 ![Screenshot 2023-04-29 222346](https://user-images.githubusercontent.com/91359207/235334010-32b0472d-11f0-499e-8816-4447ba722a1d.png)
+
+
+![image](https://user-images.githubusercontent.com/91359207/235334060-baa7ab74-e62b-4f88-8e73-12032c05fbf0.png)
