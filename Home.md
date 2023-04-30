@@ -87,13 +87,9 @@ A class can be derived from more than one base class.
 
 [Public / Private / Protected]():
 > They are access modifiers and help us implement Encapsulation (or information hiding). They tell the compiler which other classes should have access to the field or method being defined. <br>
-
 <br> private - Only the current class will have access to the field or method.
-
 <br> protected - Only the current class and subclasses (and sometimes also same-package classes) of this class will have access to the field or method.
-
 <br> public - Any class can refer to the field or call the method.
-
 <br> This assumes these keywords are used as part of a field or method declaration within a class definition.
 
 [Static Keyword](https://github.com/Vizemo/2143-OOP-Marchesi/wiki/Static-Keyword):
