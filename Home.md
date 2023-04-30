@@ -24,10 +24,6 @@ Welcome to the 2143-OOP-Marchesi wiki!
 > Constructor in C++ is a special method that is invoked automatically at the time of object creation. It is used to initialize the data members of new objects generally. The constructor in C++ has the same name as the class or structure. Constructor is invoked at the time of object creation. It constructs the values i.e. provides data for the object which is why it is known as constructors.
 
 
-[Data Member](https://github.com/Vizemo/2143-OOP-Marchesi/wiki/Data-Member):
-> Data members include members that are declared with any of the fundamental types, as well as other types, including pointer, reference, array types, bit fields, and user-defined types. You can declare a data member the same way as a variable, except that explicit initializers are not allowed inside the class definition. However, a const static data member of integral or enumeration type may have an explicit initializer.
-
-
 [Destructor](https://github.com/Vizemo/2143-OOP-Marchesi/wiki/Destructor):
 > Destructor is an instance member function which is invoked automatically whenever an object is going to be destroyed. Meaning, a destructor is the last function that is going to be called before an object is destroyed.
 
