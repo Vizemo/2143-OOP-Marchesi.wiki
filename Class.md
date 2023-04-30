@@ -21,5 +21,5 @@ The building block of C++ that leads to Object-Oriented programming is a Class. 
 * A Class is a user-defined data type that has data members and member functions.
 * Data members are the data variables and member functions are the functions used to manipulate these variables together these data members and member functions define the properties and behavior of the objects in a Class.
 * In the above example of class Car, the data member will be speed limit, mileage, etc and member functions can apply brakes, increase speed, etc.
-<br><br>
+<br>
 We can say that a Class in C++ is a blueprint representing a group of objects which shares some common properties and behaviors.
