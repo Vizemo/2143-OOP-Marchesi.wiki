@@ -10,7 +10,7 @@ Consider a real-life example of a man driving a car. The man only knows that pre
 ![AbstractioninC-282x300](https://user-images.githubusercontent.com/91359207/235330067-914f124c-bc52-4ad3-bfe3-2c5abbe56b62.png)
 Abstraction in C++
  
-##Abstraction using Classes
+## Abstraction using Classes
 
 We can implement Abstraction in C++ using classes. The class helps us to group data members and member functions using available access specifiers. A Class can decide which data member will be visible to the outside world and which is not. 
 Abstraction in Header files
