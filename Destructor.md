@@ -14,4 +14,4 @@ The thing is to be noted here, if the object is created by using new or the cons
 
 ## Syntax:
 <br>
-![Screenshot 2023-04-29 214428](https://user-images.githubusercontent.com/91359207/235333121-63e9e4e1-1e0c-4f96-888b-ac530b7476c7.png)
+![Screenshot 2023-04-29 214428](https://user-images.githubusercontent.com/91359207/235333133-8494293a-ff2b-447a-bd79-f839e98fc49d.png)
