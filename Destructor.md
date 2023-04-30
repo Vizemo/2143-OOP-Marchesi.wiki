@@ -13,5 +13,5 @@ Destructor is an instance member function which is invoked automatically wheneve
 The thing is to be noted here, if the object is created by using new or the constructor uses new to allocate memory which resides in the heap memory or the free store, the destructor should use delete to free the memory.   
 
 Syntax:
-<br>
+<br><br>
 ![Screenshot 2023-04-29 214428](https://user-images.githubusercontent.com/91359207/235333133-8494293a-ff2b-447a-bd79-f839e98fc49d.png)
