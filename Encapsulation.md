@@ -19,3 +19,5 @@ Below are the features of encapsulation:
 3. If we don’t make a function inside the class which is using the member variable of the class then we don’t call it encapsulation.
 4. Increase in the security of data
 5. It helps to control the modification of our data members.
+
+![Screenshot 2023-04-29 214428](https://user-images.githubusercontent.com/91359207/235333237-fb131166-2091-4628-b402-2cd938ec712a.png)
