@@ -6,4 +6,5 @@ reassigning a variable
 
 Since String is immutable, once created, a String object always has the same value. To add something to the end of a String, you have to create a new String object:
 > String s = "a";
+
 > s = s.concat("b"); // s+="b" and s=s+"b" also mean the same thing
